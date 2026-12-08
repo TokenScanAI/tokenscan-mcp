@@ -5,6 +5,10 @@ on:
     tags:
       - 'v*'
 
+permissions:
+  contents: read
+  id-token: write   # Trusted Publishing (OIDC) fallback
+
 jobs:
   publish:
     runs-on: ubuntu-latest
