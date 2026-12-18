@@ -13,6 +13,21 @@ Search for relay sites by name or keyword.
 ### `relay_details`
 Get detailed verification statistics for a relay.
 
+### `verify_provider` (0.3.0)
+Evidence-based provider check: trust, success rate, detection counts, service status, graveyard record.
+
+### `best_price` (0.3.0)
+Per-provider public quotes for a model (fresh within N days) with timestamps — data only, no recommendation.
+
+### `compare_models` (0.3.0)
+Price bands + evidence stats for several models (comma-separated ids).
+
+### `compliance_search` (0.3.0)
+Search China generative AI filing registry (1,245 filings + 955 registrations).
+
+### `graveyard_lookup` (0.3.0)
+Search unreachable / discontinued relay records (observable signals only).
+
 ## Usage with Claude Code
 
 ```json
